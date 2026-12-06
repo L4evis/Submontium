@@ -32,7 +32,24 @@
         .article-container h2 { font-family: 'Oswald', sans-serif; color: var(--text-ivory); margin: 2rem 0 1rem 0; }
         .article-container p { color: var(--text-dim); font-size: 1.1rem; margin-bottom: 1.5rem; }
         
-        .article-image { width: 100%; border: 1px solid rgba(205, 127, 50, 0.3); margin: 2rem 0; border-radius: 4px; }
+        .article-figure {
+    margin: 2rem 0;
+}
+
+	.article-image {
+    width: 100%;
+    border: 1px solid rgba(205, 127, 50, 0.3);
+    border-radius: 4px;
+    display: block; /* Odstraní nechtěnou mezeru pod obrázkem */
+}
+
+.article-caption {
+    font-size: 0.85rem;      /* Menší písmo než běžný text */
+    font-style: italic;      /* Kurzíva */
+    color: var(--text-dim);  /* Tlumená barva textu jako u odstavců */
+    margin-top: 0.6rem;      /* Jemný odstup těsně pod obrázkem */
+    text-align: center;      /* Zarovnání na střed (nebo smažte pro zarovnání vlevo) */
+}
         
         .back-link { display: inline-block; margin-top: 3rem; color: var(--electric-blue); text-decoration: none; font-weight: bold; border-bottom: 1px solid transparent; transition: border-color 0.3s; font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 1px; }
         .back-link:hover { border-bottom: 1px solid var(--electric-blue); }
@@ -62,9 +79,12 @@
 
         <p>My focus, however, is closer to the present day. Suppose I come across a developer on YouTube sharing a tutorial on how to build a strategy game, and I replicate every single step down to the last frame, download some free assets, and somehow slap it all together. Will that turn out to be a truly juicy experience for players? More importantly, do I even deserve for anyone to spend their time on it?</p>
 
-	
-       	<img src="images/Submontium_06_12_26_2.webp" alt="Submontium Scout unit - Promotional art for Submontium by Zdeněk Levý" class="article-image">
-
+		
+	<figure class="article-figure">
+  	  <img src="images/Submontium_06_12_26_2.webp" alt="Submontium - Promotional art for Submontium by Zdeněk Levý" class="article-image">
+   	 <figcaption class="article-caption">Water shader for reactor.</figcaption>
+	</figure>
+       	
 
         <a href="devlog.html" class="back-link">&larr; Back to Devlog Index</a>
     </main>
